@@ -5,7 +5,6 @@ C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-c
 C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\views\MainWindow.g.cs
 C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\App.g.cs
 C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce_MarkupCompile.cache
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce_MarkupCompile.lref
 C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\views\MainWindow.baml
 C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.g.resources
 C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts_22_commerce.Properties.Resources.resources
