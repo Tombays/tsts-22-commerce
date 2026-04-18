@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace tsts_22_commerce
+namespace tsts_22_commerce.views
 {
     /// <summary>
     /// Логика взаимодействия для MainWindow.xaml
