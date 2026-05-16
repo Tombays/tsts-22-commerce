@@ -1,14 +1,19 @@
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\bin\Debug\tsts-22-commerce.exe.config
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\bin\Debug\tsts-22-commerce.exe
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\bin\Debug\tsts-22-commerce.pdb
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.csprojAssemblyReference.cache
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\views\MainWindow.g.cs
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\App.g.cs
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce_MarkupCompile.cache
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\views\MainWindow.baml
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.g.resources
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts_22_commerce.Properties.Resources.resources
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.csproj.GenerateResource.cache
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.csproj.CoreCompileInputs.cache
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.exe
-C:\Users\stud\source\repos\tsts-22-commerce\tsts-22-commerce\obj\Debug\tsts-22-commerce.pdb
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/bin/Debug/tsts-22-commerce.exe.config
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/bin/Debug/tsts-22-commerce.exe
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/bin/Debug/tsts-22-commerce.pdb
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.csprojAssemblyReference.cache
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/views/MainWindow.g.cs
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/App.g.cs
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce_MarkupCompile.cache
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/views/MainWindow.baml
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.g.resources
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts_22_commerce.Properties.Resources.resources
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.csproj.GenerateResource.cache
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.csproj.CoreCompileInputs.cache
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.exe
+C:/Users/stud/source/repos/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.pdb
+/home/tombays/Documents/ЯГТУ/Технологии программирования/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.csproj.AssemblyReference.cache
+/home/tombays/Documents/ЯГТУ/Технологии программирования/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.exe.config
+/home/tombays/Documents/ЯГТУ/Технологии программирования/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts_22_commerce.Properties.Resources.resources
+/home/tombays/Documents/ЯГТУ/Технологии программирования/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.csproj.GenerateResource.cache
+/home/tombays/Documents/ЯГТУ/Технологии программирования/tsts-22-commerce/tsts-22-commerce/obj/Debug/tsts-22-commerce.csproj.CoreCompileInputs.cache

@@ -1,9 +1,9 @@
-﻿<Application x:Class="tsts_22_commerce.App"
+<Application x:Class="tsts_22_commerce.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:tsts_22_commerce"
+             xmlns:conv="clr-namespace:tsts_22_commerce.Converters"
              StartupUri="views/MainWindow.xaml">
     <Application.Resources>
-         
+        <conv:InverseBoolConverter x:Key="InverseBoolConverter"/>
     </Application.Resources>
 </Application>
